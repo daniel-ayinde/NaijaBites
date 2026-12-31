@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NaijaBites | Discover Nigerian Cuisine</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span>Naija</span>Bites.
+        </div>
+
+        <nav>
+            <a href="#" class="active" id="discoverBtn">Discover</a>
+            <a href="#">Explore</a>
+        </nav>
+
+        <button id="favoritesBtn" class="favorites-btn">
+            ♥ Favorites
+            <span id="favoritesCount">0</span>
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="heroSection">
+
+        <p class="hero-label">A TASTE OF NIGERIA</p>
+
+        <h1>
+            Discover the rich flavours
+            of <span>Nigerian cuisine.</span>
+        </h1>
+
+        <p class="hero-description">
+            Explore authentic Nigerian dishes, discover new favourites
+            and experience the beauty of our food culture.
+        </p>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a Nigerian dish..."
+            >
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD COLLECTION -->
+    <main class="food-section" id="discoverSection">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">EXPLORE OUR COLLECTION</p>
+                <h2>Discover delicious dishes</h2>
+            </div>
+
+            <p id="foodCount">Loading dishes...</p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <section class="filters">
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+            </select>
+
+            <select id="regionFilter">
+                <option value="">All Regions</option>
+            </select>
+
+            <label>
+                <input type="checkbox" id="vegetarianFilter">
+                Vegetarian
+            </label>
+
+            <label>
+                <input type="checkbox" id="spicyFilter">
+                Spicy
+            </label>
+
+            <button id="clearFilters">Clear Filters</button>
+
+        </section>
+
+
+        <!-- LOADING MESSAGE -->
+        <div id="loading" class="loading">
+            Loading Nigerian dishes...
+        </div>
+
+
+        <!-- ERROR MESSAGE -->
+        <div id="errorMessage" class="error-message" hidden>
+            <p>Unable to load dishes.</p>
+            <button id="retryBtn">Try Again</button>
+        </div>
+
+
+        <!-- FOOD CARDS -->
+        <section id="foodContainer" class="food-grid">
+
+        </section>
+
+
+        <!-- EMPTY STATE -->
+        <div id="emptyState" class="empty-state" hidden>
+            <h3>No dishes found</h3>
+            <p>Try changing your search or filters.</p>
+        </div>
+
+    </main>
+
+
+    <!-- FAVORITES SECTION -->
+    <main class="food-section" id="favoritesSection" hidden>
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">YOUR PERSONAL COLLECTION</p>
+                <h2>Your Favourite Dishes</h2>
+            </div>
+            <button id="clearAllFavorites" class="clear-favorites-btn"> Clear All Favorites</button>
+         
+            <button id="backToDiscover" class="clear-favorites-btn">
+                ← Back to Discover
+            </button>
+
+        </div>
+
+        <section id="favoritesContainer" class="food-grid">
+
+        </section>
+
+        <div id="favoritesEmpty" class="empty-state" hidden>
+
+            <h3>No favourites yet ❤️</h3>
+
+            <p>
+                Explore our collection and save dishes you love.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOD DETAILS MODAL -->
+    <div id="foodModal" class="modal" hidden>
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-modal">
+                &times;
+            </button>
+
+            <div id="modalDetails"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
